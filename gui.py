@@ -14,7 +14,7 @@ window.iconphoto(True,icon)
 
 window.config(bg="#3b403d")
 
-side_bar = tk.Frame(window,background="#808584" , width=150 , bd = 5 , relief="raised")
+side_bar = tk.Frame(window,background="#C9CACA" , width=150 , bd = 5 , relief="raised")
 side_bar.pack(side="left" , fill="y", )
 
 songs = [
